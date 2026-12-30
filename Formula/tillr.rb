@@ -1,25 +1,25 @@
 class Tillr < Formula
   desc "tillr: daemon, desktop client and terminal UI for supervising coding agents"
   homepage "https://github.com/frr0/tillr"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/frr0/tillr/releases/download/v0.2.0/tillr-aarch64-apple-darwin.tar.xz"
-      sha256 "d88a69e9379a7e655f682c3701cd60790cd03b4658571a421b0fb2045c0922e4"
+      url "https://github.com/frr0/tillr/releases/download/v0.3.0/tillr-aarch64-apple-darwin.tar.xz"
+      sha256 "41eaa5aea2ced9e6e6d1e27db65baed099dbcd5c63ae068da76782f22a80abe2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/frr0/tillr/releases/download/v0.2.0/tillr-x86_64-apple-darwin.tar.xz"
-      sha256 "e9d6caff759f705a3b02801f11494affdf7cda1c7db9856d2a56ea4bbc1d8f75"
+      url "https://github.com/frr0/tillr/releases/download/v0.3.0/tillr-x86_64-apple-darwin.tar.xz"
+      sha256 "734a3a1c3cab9384ef36c7c2b224319d5aea9f485dbdcfc8f321450654e089c8"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/frr0/tillr/releases/download/v0.2.0/tillr-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "dd02d6f5bfaef61a48a342686862b7fe4551cb7faaeca16e3a8fbd9d9bd13cb1"
+      url "https://github.com/frr0/tillr/releases/download/v0.3.0/tillr-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "2c942493b12ac6e4c7ec140307e7ed70a670fc8c5a00038ffead91064c5a169c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/frr0/tillr/releases/download/v0.2.0/tillr-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "d975bf93dcf4efd08a30797cb5d31936e3d4bd0d0b3928938e5dd64f5f2c6b07"
+      url "https://github.com/frr0/tillr/releases/download/v0.3.0/tillr-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1adce8be7a8f9e63263c7cf81055e3d08c5d724aae55154941d26a0939c0237f"
     end
   end
 
